@@ -1,0 +1,487 @@
+
+/* ========================================
+   1. GLOBAL THEME
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF7ED;
+    color: #1E293B;
+    margin: 0;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* ========================================
+   2. MAIN HEADING
+======================================== */
+
+h1 {
+    color: #EA580C;
+    font-size: 56px;
+    text-align: center;
+    font-weight: 800;
+    margin: 25px 0 35px;
+    letter-spacing: -1px;
+}
+
+h2 {
+    color: #1E293B;
+}
+
+/* ========================================
+   3. REPORT FORM
+======================================== */
+
+.rpmenu form {
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(124, 45, 18, 0.08);
+}
+
+label {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 9px;
+    color: #334155;
+}
+
+.input-data {
+    display: block;
+    width: 100%;
+    height: 48px;
+    font-size: 16px;
+    padding: 10px 14px;
+    margin: 0 0 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-data:focus {
+    outline: none;
+    border-color: #F97316;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.12);
+}
+
+.input-img {
+    display: block;
+    max-width: 100%;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ========================================
+   4. IMAGE PREVIEW
+======================================== */
+
+.image-box {
+    width: 100%;
+    min-height: 250px;
+    margin: 10px 0 25px;
+    border: 2px dashed #FDBA74;
+    border-radius: 14px;
+    background-color: #FFF7ED;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#previewImage {
+    display: none;
+    max-width: 90%;
+    max-height: 180px;
+    object-fit: contain;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* ========================================
+   5. BUTTONS
+======================================== */
+
+.submit {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    min-height: 52px;
+    margin: 30px auto 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #F97316;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.submit:hover {
+    background-color: #EA580C;
+    transform: translateY(-2px);
+}
+
+.submit:disabled {
+    background-color: #FDBA74;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   6. HOME MENU
+======================================== */
+
+.menu-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FFFFFF;
+    color: #EA580C;
+
+    width: 100%;
+    max-width: 480px;
+    min-height: 85px;
+
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+
+    margin: 22px auto;
+    padding: 15px;
+    border: 1px solid #FFEDD5;
+    border-radius: 14px;
+
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(124, 45, 18, 0.06);
+    transition: all 0.2s;
+}
+
+.menu-link:hover {
+    background-color: #FFF7ED;
+    border-color: #FDBA74;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(124, 45, 18, 0.10);
+}
+
+/* ========================================
+   7. REPORT LIST
+======================================== */
+
+#reportList,
+#myReportList {
+    max-width: 900px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.report-card,
+.my-report-card {
+    background-color: #FFFFFF;
+    padding: 28px;
+    margin-bottom: 22px;
+    border: 1px solid #FFEDD5;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(124, 45, 18, 0.07);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.report-card:hover,
+.my-report-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(124, 45, 18, 0.11);
+}
+
+.report-card h2,
+.my-report-card h2 {
+    font-size: 25px;
+    color: #C2410C;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.report-card p,
+.my-report-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 9px 0;
+    color: #475569;
+}
+
+/* ========================================
+   8. REPORT IMAGES
+======================================== */
+
+.report-image,
+.my-report-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #FFEDD5;
+    margin: 15px 0;
+}
+
+/* ========================================
+   9. RECEIVED BUTTON
+======================================== */
+
+.received-button {
+    background-color: #16A34A;
+    color: #FFFFFF;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.received-button:hover {
+    background-color: #15803D;
+    transform: translateY(-2px);
+}
+
+.received-button:disabled {
+    background-color: #9CA3AF;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ========================================
+   10. RESULT MESSAGE
+======================================== */
+
+#resultMessage {
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #C2410C;
+}
+
+/* ========================================
+   11. ERROR MESSAGE
+======================================== */
+
+.received-error {
+    color: #DC2626 !important;
+    font-size: 14px !important;
+    margin-top: 10px !important;
+}
+
+/* ========================================
+   12. RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin: 20px 0 25px;
+    }
+
+    .rpmenu form {
+        padding: 20px;
+    }
+
+    .menu-link {
+        font-size: 19px;
+        min-height: 70px;
+        margin: 18px auto;
+    }
+
+    .report-card,
+    .my-report-card {
+        padding: 20px;
+    }
+
+    .report-card h2,
+    .my-report-card h2 {
+        font-size: 21px;
+    }
+
+    .report-card p,
+    .my-report-card p {
+        font-size: 15px;
+    }
+
+    .report-image,
+    .my-report-image {
+        max-width: 100%;
+        height: 210px;
+    }
+
+    .submit {
+        font-size: 17px;
+    }
+}
+
+/* ========================================
+   AUTHENTICATION DESIGN
+======================================== */
+
+/* Login Card */
+.auth-card {
+    max-width: 480px;
+    width: 100%;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #FFEDD5;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(124, 45, 18, 0.07);
+}
+
+.auth-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.auth-card h2 {
+    color: #C2410C;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.auth-card p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Login Button */
+.auth-button {
+    display: block;
+    width: 100%;
+    min-height: 50px;
+    margin-top: 22px;
+    background-color: #F97316;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-button:hover {
+    background-color: #EA580C;
+    transform: translateY(-2px);
+}
+
+/* User Profile Card */
+.user-card {
+    max-width: 480px;
+    width: 100%;
+    margin: 25px auto;
+    padding: 18px 22px;
+    background-color: #FFFFFF;
+    border: 1px solid #FFEDD5;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 4px 15px rgba(124, 45, 18, 0.06);
+}
+
+.user-card[hidden],
+.auth-card[hidden] {
+    display: none !important;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    background-color: #FFF7ED;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.user-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-welcome {
+    color: #94A3B8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-details p {
+    color: #334155;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+}
+
+/* Logout Button */
+.logout-button {
+    background-color: #FFF7ED;
+    color: #EA580C;
+    border: 1px solid #FDBA74;
+    border-radius: 9px;
+    padding: 10px 17px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    flex-shrink: 0;
+}
+
+.logout-button:hover {
+    background-color: #EA580C;
+    color: #FFFFFF;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .auth-card {
+        padding: 22px;
+    }
+
+    .user-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .user-details p {
+        font-size: 12px;
+    }
+
+    .logout-button {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+}

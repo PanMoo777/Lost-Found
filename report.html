@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Lost Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="rpmenu">
+
+    <h1>Report a Lost Item</h1>
+
+    <a href="index.html" class="menu-link">
+        Back to Home
+    </a>
+
+    <!-- Login section -->
+    <div id="loginSection" class="auth-card">
+        <div class="auth-icon">👋</div>
+        <h2>Welcome to Lost & Found</h2>
+        <p>Please login before reporting a lost item.</p>
+
+        <button type="button" id="loginButton" class="auth-button">
+            Login with Google
+        </button>
+    </div>
+
+    <!-- User information -->
+    <div id="userSection" class="user-card" hidden>
+        <div class="user-avatar">👤</div>
+
+        <div class="user-details">
+            <span class="user-welcome">Logged in as</span>
+            <p id="userInfo"></p>
+        </div>
+
+        <button type="button" id="logoutButton" class="logout-button">
+            Logout
+        </button>
+    </div>
+
+
+    <!-- Report form -->
+    <form id="reportForm" hidden>
+
+        <label for="img">Upload Image (optional)</label>
+        <div class="image-box">
+            <img id="previewImage" alt="Image Preview">
+            <input type="file" id="img" class="input-img" accept="image/*">
+        </div>
+
+        <label for="itemname">Name of the missing item</label>
+        <input type="text" id="itemname" class="input-data"
+               placeholder="Input name" required>
+
+        <label for="place">Place where item may have been lost</label>
+        <input type="text" id="place" class="input-data"
+               placeholder="Input place" required>
+
+        <label for="date">Date when item may have been lost (Use Christian era)</label>
+        <input type="date" id="date" class="input-data" required>
+
+        <label for="time">Time when item may have been lost (optional)</label>
+        <input type="time" id="time" class="input-data">
+
+        <label for="contact">Your contact</label>
+        <input type="text" id="contact" class="input-data"
+               placeholder="Phone Number, IG, FB" required>
+
+        <button type="submit" class="submit">SUBMIT</button>
+
+        <p id="resultMessage"></p>
+    </form>
+
+    <script type="module" src="scrips.js"></script>
+
+</body>
+</html>
